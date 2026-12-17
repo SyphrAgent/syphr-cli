@@ -3,12 +3,12 @@
 Find the cryptography a large quantum computer breaks: ECDSA, RSA and Ed25519 signatures, ES256 / RS256 / EdDSA JWT, ECDH and RSA key transport, P-256 certificates and EVM signing (`ecrecover`, EIP-712, permit). No dependencies.
 
 ```sh
-npx github:SyphrAgent/syphr-cli                          # scan the current directory, offline
-npx github:SyphrAgent/syphr-cli --min-score 50 --sarif syphr.sarif
-SYPHR_KEY=syphr_… npx github:SyphrAgent/syphr-cli panva/jose          # a public GitHub repo
-SYPHR_KEY=syphr_… npx github:SyphrAgent/syphr-cli --lockfile package-lock.json
-SYPHR_KEY=syphr_… npx github:SyphrAgent/syphr-cli --tls github.com
-SYPHR_KEY=syphr_… npx github:SyphrAgent/syphr-cli --ssh github.com
+npx syphr-cli                          # scan the current directory, offline
+npx syphr-cli --min-score 50 --sarif syphr.sarif
+SYPHR_KEY=syphr_… npx syphr-cli panva/jose          # a public GitHub repo
+SYPHR_KEY=syphr_… npx syphr-cli --lockfile package-lock.json
+SYPHR_KEY=syphr_… npx syphr-cli --tls github.com
+SYPHR_KEY=syphr_… npx syphr-cli --ssh github.com
 ```
 
 The local scan never leaves your machine. Everything else runs on [syphr.xyz](https://syphr.xyz) and needs a SYPHR holder key: create one at [syphr.xyz/console#Connect](https://syphr.xyz/console#Connect).
