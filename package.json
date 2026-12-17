@@ -1,0 +1,40 @@
+{
+  "name": "syphr-cli",
+  "version": "1.0.0",
+  "description": "Find the cryptography quantum computers break: signatures, JWT, key exchange, certificates and EVM signing in JS, TS, Go, Python and Solidity.",
+  "type": "module",
+  "bin": {
+    "syphr": "bin/syphr.mjs"
+  },
+  "files": [
+    "bin",
+    "lib"
+  ],
+  "scripts": {
+    "prepack": "node sync-engine.mjs",
+    "test": "node test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "keywords": [
+    "post-quantum",
+    "pqc",
+    "cryptography",
+    "ml-dsa",
+    "ml-kem",
+    "jwt",
+    "ecdsa",
+    "sarif",
+    "security",
+    "scanner"
+  ],
+  "homepage": "https://syphr.xyz",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SyphrAgent/syphr-cli.git"
+  },
+  "bugs": "https://github.com/SyphrAgent/syphr-cli/issues",
+  "author": "Syphr (https://syphr.xyz)"
+}

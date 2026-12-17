@@ -1,0 +1,4 @@
+node_modules/
+*.sarif
+*.tgz
+.DS_Store
