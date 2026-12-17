@@ -1,4 +1,8 @@
-# syphr-cli
+<p align="center"><img src="https://raw.githubusercontent.com/SyphrAgent/syphr-cli/main/assets/syphr-mark.png" alt="Syphr" width="96" height="96"></p>
+
+<h1 align="center">syphr-cli</h1>
+
+<p align="center"><a href="https://syphr.xyz">syphr.xyz</a> · <a href="https://www.npmjs.com/package/syphr-cli">npm</a> · <a href="https://github.com/SyphrAgent/syphr-cli">GitHub</a></p>
 
 Find the cryptography a large quantum computer breaks: ECDSA, RSA and Ed25519 signatures, ES256 / RS256 / EdDSA JWT, ECDH and RSA key transport, P-256 certificates and EVM signing (`ecrecover`, EIP-712, permit). No dependencies.
 

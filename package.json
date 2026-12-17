@@ -1,6 +1,6 @@
 {
   "name": "syphr-cli",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find the cryptography quantum computers break: signatures, JWT, key exchange, certificates and EVM signing in JS, TS, Go, Python and Solidity.",
   "type": "module",
   "bin": {
